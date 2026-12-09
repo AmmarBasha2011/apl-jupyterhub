@@ -1,20 +1,20 @@
 {
-  "name": "jupyterhub",
-  "package": "jupyterhub",
-  "version": "1.0.0",
-  "title": "مكتبة jupyterhub — مكتبة jupyterhub للغة APL للغة APL",
-  "description": "مكتبة jupyterhub للغة APL. كلمات عربية للغة APL تلف حزمة jupyterhub.",
-  "entry": "jupyterhub_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyterhub"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyterhub"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyterhub"
+ "name": "jupyterhub",
+ "package": "jupyterhub",
+ "version": "1.0.0",
+ "title": "مكتبة jupyterhub للغة APL",
+ "description": "مكتبة jupyterhub للغة APL. كلمات عربية للغة APL تلف حزمة jupyterhub.",
+ "entry": "jupyterhub_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyterhub"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyterhub"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyterhub"
 }
